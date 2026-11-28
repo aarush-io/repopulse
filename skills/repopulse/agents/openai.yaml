@@ -1,0 +1,7 @@
+interface:
+  display_name: "RepoPulse"
+  short_description: "Evidence-backed GitHub repository intelligence"
+  default_prompt: "Use $repopulse to analyze https://github.com/owner/repo and rank the most useful next actions."
+
+policy:
+  allow_implicit_invocation: true
